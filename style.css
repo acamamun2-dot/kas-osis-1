@@ -1,0 +1,246 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #edf1f6;
+    color: #17243b;
+}
+
+.header {
+    background: linear-gradient(135deg, #101c35, #1d426e);
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+    border-bottom: 5px solid #d4ad52;
+}
+
+.logo {
+    font-size: 42px;
+    margin-bottom: 8px;
+}
+
+.header h1 {
+    font-size: 34px;
+    letter-spacing: 5px;
+}
+
+.header p {
+    margin-top: 10px;
+    color: #d5dfed;
+}
+
+.tanggal-header {
+    margin-top: 15px;
+    color: #f0cf78;
+    font-weight: bold;
+}
+
+main {
+    width: 94%;
+    max-width: 1100px;
+    margin: 25px auto;
+}
+
+.panel {
+    background: white;
+    padding: 24px;
+    margin-bottom: 22px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+}
+
+.panel h2 {
+    text-align: center;
+    color: #183d68;
+    margin-bottom: 22px;
+    font-size: 21px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #354966;
+}
+
+input, select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #dce3ed;
+    border-radius: 9px;
+    font-size: 15px;
+    outline: none;
+    background: #f8fafd;
+    color: #17243b;
+}
+
+input:focus, select:focus {
+    border-color: #2469a8;
+}
+
+button {
+    padding: 14px;
+    border: none;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-simpan {
+    background: #183d68;
+    color: white;
+    margin-top: 8px;
+}
+
+.btn-simpan:hover {
+    background: #245b94;
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    min-width: 850px;
+    border-collapse: collapse;
+}
+
+th {
+    background: #183d68;
+    color: white;
+    padding: 14px 10px;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+td {
+    text-align: center;
+    padding: 13px 10px;
+    border-bottom: 1px solid #e6ebf1;
+    font-size: 13px;
+}
+
+td:nth-child(3) {
+    text-align: left;
+}
+
+tr:hover {
+    background: #f3f7fc;
+}
+
+.jenis-masuk {
+    color: #13834b;
+    font-weight: bold;
+}
+
+.jenis-keluar {
+    color: #d04444;
+    font-weight: bold;
+}
+
+.btn-hapus {
+    background: #d94a4a;
+    color: white;
+    padding: 8px 10px;
+    font-size: 12px;
+}
+
+.rekap-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+.rekap-item strong {
+    font-size: 17px;
+}
+
+.masuk {
+    background: #e4f6ec;
+    color: #13834b;
+}
+
+.keluar {
+    background: #fdeaea;
+    color: #c83c3c;
+}
+
+.saldo {
+    background: #e7effb;
+    color: #183d68;
+    border-left: 5px solid #d4ad52;
+}
+
+.reset {
+    text-align: center;
+}
+
+.reset p {
+    color: #777;
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+
+.btn-reset {
+    background: #b93636;
+    color: white;
+    width: 100%;
+}
+
+.btn-reset:hover {
+    background: #922828;
+}
+
+footer {
+    background: #101c35;
+    color: white;
+    text-align: center;
+    padding: 28px 15px;
+}
+
+footer p {
+    margin-top: 8px;
+    font-size: 13px;
+    color: #cbd8e9;
+}
+
+footer small {
+    display: block;
+    margin-top: 12px;
+    color: #b8c7d9;
+}
+
+@media (max-width: 600px) {
+    .header h1 {
+        font-size: 27px;
+    }
+
+    .panel {
+        padding: 17px;
+    }
+
+    .rekap-item {
+        font-size: 13px;
+    }
+
+    .rekap-item strong {
+        font-size: 14px;
+    }
+}
